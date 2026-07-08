@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+
+/* Black theme tokens */
+:root {
+  --bg: #000;
+  --text: #fff;
+  --muted: #bdbdbd;
+  --border: #2a2a2a;
+}
+
+html, body, #root { height: 100%; margin: 0;
+  padding: 0;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* tiny helpers */
+.card-img { transition: transform .25s ease; }
+.card-img:hover { transform: scale(1.02); }
